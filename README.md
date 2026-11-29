@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Anushkaa27/Github/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anushkaa27/Github/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Anushkaa27/Github/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Anushkaa27/Github/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/Anushkaa27/Github/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Anushkaa27/Github/tree/master/0075-sort-colors) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Anushkaa27/Github/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anushkaa27/Github/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Anushkaa27/Github/tree/master/0076-minimum-window-substring) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anushkaa27/Github/tree/master/0166-fraction-to-recurring-decimal) |
 | [0359-logger-rate-limiter](https://github.com/Anushkaa27/Github/tree/master/0359-logger-rate-limiter) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Anushkaa27/Github/tree/master/0075-sort-colors) |
 | [1086-high-five](https://github.com/Anushkaa27/Github/tree/master/1086-high-five) |
 ## Dynamic Programming
@@ -86,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anushkaa27/Github/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Anushkaa27/Github/tree/master/0076-minimum-window-substring) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anushkaa27/Github/tree/master/0166-fraction-to-recurring-decimal) |
 | [0344-reverse-string](https://github.com/Anushkaa27/Github/tree/master/0344-reverse-string) |
