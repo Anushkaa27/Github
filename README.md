@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Anushkaa27/Github/tree/master/0007-reverse-integer) |
+| [0069-sqrtx](https://github.com/Anushkaa27/Github/tree/master/0069-sqrtx) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anushkaa27/Github/tree/master/0166-fraction-to-recurring-decimal) |
 | [0231-power-of-two](https://github.com/Anushkaa27/Github/tree/master/0231-power-of-two) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anushkaa27/Github/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Anushkaa27/Github/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkaa27/Github/tree/master/0209-minimum-size-subarray-sum) |
 ## Prefix Sum
 |  |
@@ -138,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Anushkaa27/Github/tree/master/0064-minimum-path-sum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Anushkaa27/Github/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
