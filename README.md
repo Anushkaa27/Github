@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Anushkaa27/Github/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Anushkaa27/Github/tree/master/0053-maximum-subarray) |
 | [0191-number-of-1-bits](https://github.com/Anushkaa27/Github/tree/master/0191-number-of-1-bits) |
 ## Bit Manipulation
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Anushkaa27/Github/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/Anushkaa27/Github/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anushkaa27/Github/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Anushkaa27/Github/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Anushkaa27/Github/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/Anushkaa27/Github/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkaa27/Github/tree/master/0209-minimum-size-subarray-sum) |
 ## Prefix Sum
