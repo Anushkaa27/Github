@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/Anushkaa27/Github/tree/master/0706-design-hashmap) |
 | [1086-high-five](https://github.com/Anushkaa27/Github/tree/master/1086-high-five) |
 | [1319-unique-number-of-occurrences](https://github.com/Anushkaa27/Github/tree/master/1319-unique-number-of-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushkaa27/Github/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Anushkaa27/Github/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0215-kth-largest-element-in-an-array) |
 | [1086-high-five](https://github.com/Anushkaa27/Github/tree/master/1086-high-five) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushkaa27/Github/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Anushkaa27/Github/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/Anushkaa27/Github/tree/master/0443-string-compression) |
 | [1446-consecutive-characters](https://github.com/Anushkaa27/Github/tree/master/1446-consecutive-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushkaa27/Github/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Anushkaa27/Github/tree/master/0387-first-unique-character-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushkaa27/Github/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Data Stream
 |  |
 | ------- |
@@ -159,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0215-kth-largest-element-in-an-array) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushkaa27/Github/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
