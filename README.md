@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Anushkaa27/Github/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Anushkaa27/Github/tree/master/0053-maximum-subarray) |
 | [0191-number-of-1-bits](https://github.com/Anushkaa27/Github/tree/master/0191-number-of-1-bits) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0215-kth-largest-element-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Anushkaa27/Github/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Anushkaa27/Github/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkaa27/Github/tree/master/0209-minimum-size-subarray-sum) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0215-kth-largest-element-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0706-design-hashmap](https://github.com/Anushkaa27/Github/tree/master/0706-design-hashmap) |
 | [1086-high-five](https://github.com/Anushkaa27/Github/tree/master/1086-high-five) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Anushkaa27/Github/tree/master/0075-sort-colors) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0215-kth-largest-element-in-an-array) |
 | [1086-high-five](https://github.com/Anushkaa27/Github/tree/master/1086-high-five) |
 ## Dynamic Programming
 |  |
@@ -130,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0215-kth-largest-element-in-an-array) |
 | [1086-high-five](https://github.com/Anushkaa27/Github/tree/master/1086-high-five) |
 ## Queue
 |  |
@@ -151,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Anushkaa27/Github/tree/master/0069-sqrtx) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Anushkaa27/Github/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
