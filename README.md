@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Anushkaa27/Github/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Anushkaa27/Github/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/Anushkaa27/Github/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anushkaa27/Github/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Anushkaa27/Github/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anushkaa27/Github/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Anushkaa27/Github/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Anushkaa27/Github/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Anushkaa27/Github/tree/master/0076-minimum-window-substring) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anushkaa27/Github/tree/master/0166-fraction-to-recurring-decimal) |
@@ -170,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushkaa27/Github/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Anushkaa27/Github/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
