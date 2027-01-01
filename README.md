@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anushkaa27/Github/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Anushkaa27/Github/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Anushkaa27/Github/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/Anushkaa27/Github/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Anushkaa27/Github/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Anushkaa27/Github/tree/master/0443-string-compression) |
 ## Sorting
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Anushkaa27/Github/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Anushkaa27/Github/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Anushkaa27/Github/tree/master/0076-minimum-window-substring) |
+| [0125-valid-palindrome](https://github.com/Anushkaa27/Github/tree/master/0125-valid-palindrome) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anushkaa27/Github/tree/master/0166-fraction-to-recurring-decimal) |
 | [0344-reverse-string](https://github.com/Anushkaa27/Github/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anushkaa27/Github/tree/master/0387-first-unique-character-in-a-string) |
